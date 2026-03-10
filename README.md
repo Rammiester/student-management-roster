@@ -27,7 +27,7 @@ A sleek, modern student management dashboard built with React and Vite. Features
 
 1. **Clone the repo**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Rammiester/student-management-roster.git
    cd react
    ```
 
