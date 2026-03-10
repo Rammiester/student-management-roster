@@ -95,7 +95,7 @@ function App() {
         />
         {searchTerm && (
           <span style={{ color: 'var(--text-secondary)', fontSize: '0.875rem' }}>
-            Found {filteredStudents.length} results
+            Found {filtered.length} results
           </span>
         )}
       </div>
